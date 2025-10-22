@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+   <link rel="stylesheet" href="stage.css">
+</head>
+<body>
+    <article data-testid="test-profile-card">
+        <header class="card-header">
+            <h2 data-testid="test-user-name">Toromade Joshua Ayodele</h2>
+            <p>Frontend dev & Ninja Developer 🚀</p>
+        </header>
+        
+        <div class="card-content">
+            <div class="profile-image-container">
+                <figure>
+                    <img 
+                        data-testid="test-user-avatar" 
+                        src="" 
+                        alt="Profile photo of Toromade Joshua Ayodele - Frontend Developer"
+                        id="profile-avatar"
+                    >
+                    <figcaption>Frontend Ninja 🥷</figcaption>
+                </figure>
+                <div class="image-upload-container">
+                    <input type="file" id="image-upload" accept="image/*">
+                    <button class="upload-btn" onclick="document.getElementById('image-upload').click()">
+                        Upload Your Photo
+                    </button>
+                    
+                </div>
+            </div>
+            
+            <div class="profile-details">
+                <p data-testid="test-user-bio">
+Passionate frontend engineer with a deep understanding of modern web architectures and component-driven development. I specialize in crafting performant, accessible, and scalable user interfaces using React, Next.js, and Vue. With strong expertise in HTML, CSS, and JavaScript (ES6+), I focus on writing clean, testable code and building seamless user experiences.
+
+I’m constantly exploring emerging frontend technologies, optimizing developer workflows, and contributing to open-source communities. Beyond code, I enjoy refining UI/UX details, improving accessibility, and mentoring fellow developers to build better products together.
+                </p>
+                
+                <div class="time-container">
+                    <span class="time-label">Current Time (ms):</span>
+                    <span data-testid="test-user-time" id="current-time">0</span>
+                </div>
+                
+                <section class="social-section">
+                    <h3>Connect With Me</h3>
+                    <nav data-testid="test-user-social-links">
+                        <ul>
+                            <li>
+                                <a 
+                                    href="https://github.com/jojoboy-dev" 
+                                    target="_blank" 
+                                    rel="noopener noreferrer"
+                                    data-testid="test-user-social-github"
+                                >
+                                    <span class="social-icon">💻</span> GitHub
+                                </a>
+                            </li>
+                            <li>
+                                <a 
+                                    href="https://www.linkedin.com/in/joshua-toromade-ayodele" 
+                                    target="_blank" 
+                                    rel="noopener noreferrer"
+                                    data-testid="test-user-social-linkedin"
+                                >
+                                    <span class="social-icon">💼</span> LinkedIn
+                                </a>
+                            </li>
+                            <li>
+                                <a 
+                                    href="https://x.com/thatjojoboy" 
+                                    target="_blank" 
+                                    rel="noopener noreferrer"
+                                    data-testid="test-user-social-twitter"
+                                >
+                                    <span class="social-icon">🐦</span> Twitter
+                                </a>
+                            </li>
+                            <li>
+                                <a 
+                                    href="https://codepen.io/Joshua-Toromade" 
+                                    target="_blank" 
+                                    rel="noopener noreferrer"
+                                    data-testid="test-user-social-codepen"
+                                >
+                                    <span class="social-icon">✏</span> CodePen
+                                </a>
+                            </li>
+                            <li>
+                                <a 
+                                    href="./contact/contact.html" 
+                                    target="_blank" 
+                                    rel="noopener noreferrer"
+                                    data-testid="test-user-social-twitter"
+                                >
+                                    <span class="social-icon"></span> Contact us
+                                </a>
+                            </li>
+
+                            <li>
+                                <a 
+                                    href="./about/about.html" 
+                                    target="_blank" 
+                                    rel="noopener noreferrer"
+                                    data-testid="test-user-social-twitter"
+                                >
+                                    <span class="social-icon"></span> About us
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </section>
+                
+                <section class="hobbies-section">
+                    <h3>Hobbies</h3>
+                    <ul data-testid="test-user-hobbies">
+                        <li>Coding Challenges</li>
+                        <li>UI/UX Design</li>
+                        <li>Open Source</li>
+                        <li>Tech Meetups</li>
+                        <li>Video Games</li>
+                        <li>Reading Docs</li>
+                    </ul>
+                </section>
+                
+                <section class="dislikes-section">
+                    <h3>Dislikes</h3>
+                    <ul data-testid="test-user-dislikes">
+                        <li>Broken Tests</li>
+                        <li>Slow Websites</li>
+                        <li>Inaccessible UI</li>
+                        <li>Browser Inconsistencies</li>
+                        <li>Merge Conflicts</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Last updated: <span id="last-updated"></span></p>
+        </footer>
+    </article>
+
+    <script src="stage.js">
+       
+    </script>
+</body>
+</html>

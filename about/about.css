@@ -1,0 +1,98 @@
+:root {
+            --primary-color: #cfa61c;
+            --secondary-color: #8338ec;
+            --text-color: #333;
+            --light-bg: #f8f9fa;
+            --card-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            --border-radius: 12px;
+            --transition: all 0.3s ease;
+        }
+
+
+        body {
+            background: linear-gradient(135deg, #cfa61c 0%, #8338ec 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            color: var(--text-color);
+        }
+
+                h1{
+                    color: #cfa61c;
+                }
+
+
+        .about-background{
+            background-color: #f8f9fa;
+            width: 900px;
+            border-radius: 30px;
+            text-align: center;
+           line-height: 30px;
+           padding: 20px;
+        }
+
+         @media (min-width: 768px) {
+            .about-background {
+                flex-direction: row;
+                align-items: center;
+            }
+        }
+
+       .navig{
+        display: flex;
+        justify-content: center;
+       }
+
+        .btn1{
+            background-color: #cfa61c;
+            font-size: 18px;
+            width: 120px;
+            height: 50px;
+           display: flex;
+           align-items: center;
+           border-radius: 20px;
+           padding-left: 25px;
+
+        }
+
+                  @media (min-width: 768px) {
+            .btn1 {
+                align-items: center;
+            }
+        }
+
+            .navi{
+                border: none;
+            }
+
+
+            .btn1:hover{
+                background-color: #8338ec;
+            }
+
+                .btn2:hover{
+                background-color: #8338ec;
+            }
+
+         .btn2{
+            background-color: #cfa61c;
+            font-size: 18px;
+            width: 120px;
+            height: 50px;
+           display: flex;
+           align-items: center;
+           border-radius: 20px;
+           padding-left: 25px;
+           margin-left: 20px;
+
+        }
+
+    
+
+         @media (min-width: 768px) {
+            .btn2 {
+               align-items: center;
+            }
+        }
